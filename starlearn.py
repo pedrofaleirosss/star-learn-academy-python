@@ -2,10 +2,26 @@ from collections import deque
 
 
 # ============================================================
-# STARLEARN ACADEMY - DYNAMIC PROGRAMMING
-# Tema: Space Connect
-# Estrutura usada: Grafo + Fila + Pilha
-# Objetivo: recomendar uma trilha de aprendizagem espacial
+# STARLEARN ACADEMY
+# Global Solution: Space Connect
+# Disciplina: Dynamic Programming
+#
+# Problema:
+# Muitos estudantes e usuários interessados em tecnologia possuem
+# pouco acesso a uma educação prática, organizada e interativa sobre
+# indústria espacial, tecnologias orbitais, dados espaciais e carreiras
+# da economia espacial.
+#
+# Solução:
+# O StarLearn Academy organiza conteúdos educacionais sobre espaço
+# em trilhas e missões gamificadas. Neste programa, utilizamos um
+# grafo para representar a conexão entre mais de 30 missões, uma fila
+# para organizar a ordem de estudos e uma pilha para organizar a revisão.
+#
+# Estruturas utilizadas:
+# - Grafo: representa missões e seus caminhos de aprendizagem.
+# - Fila: representa a sequência recomendada de estudos.
+# - Pilha: representa a ordem de revisão, começando pelo último conteúdo estudado.
 # ============================================================
 
 
@@ -566,7 +582,7 @@ def menu():
 
     while True:
         print("\n==========================================")
-        print(" STARLEARN ACADEMY - DYNAMIC PROGRAMMING")
+        print(" STARLEARN ACADEMY - TRILHAS DE APRENDIZAGEM ESPACIAL")
         print("==========================================")
         print("1 - Listar todas as missões")
         print("2 - Listar temas disponíveis")
